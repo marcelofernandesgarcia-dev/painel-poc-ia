@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Painel da POC de IA — Relatórios de gestão das transferências especiais</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="vendor/govbr-ds/tokens-ds.min.css">
+  <link rel="stylesheet" href="vendor/govbr-ds/skiplink.min.css">
+  <link rel="stylesheet" href="vendor/govbr-ds/button.min.css">
+  <link rel="stylesheet" href="vendor/govbr-ds/message.min.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <nav class="br-skiplink" aria-label="Atalhos de acessibilidade">
+    <a class="br-item" href="#conteudo" accesskey="1">Ir para o conteúdo <span aria-hidden="true">(1)</span></a>
+    <a class="br-item" href="#navegacao" accesskey="2">Ir para o menu <span aria-hidden="true">(2)</span></a>
+    <a class="br-item" href="#rodape" accesskey="4">Ir para o rodapé <span aria-hidden="true">(4)</span></a>
+  </nav>
+
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-alerta" viewBox="0 0 24 24"><path d="M12 4l9 16H3z"/><path d="M12 10v4"/><path d="M12 17v.5"/></symbol>
+    <symbol id="i-copiar" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="1"/><path d="M16 8V4H4v12h4"/></symbol>
+    <symbol id="i-externo" viewBox="0 0 24 24"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v6H4V6h6"/></symbol>
+    <symbol id="i-baixar" viewBox="0 0 24 24"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></symbol>
+    <symbol id="i-contraste" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></symbol>
+  </svg>
+
+  <header class="cabecalho">
+    <div class="cabecalho-interno">
+      <img class="logo" src="img/transferegov-logo.png" width="120" height="40" alt="TRANSFEREGOV.BR">
+      <p class="cabecalho-titulo">Painel da POC de IA <span class="cabecalho-sub">Relatórios de gestão das transferências especiais</span></p>
+      <button type="button" class="br-button secondary small botao-contraste" id="botao-contraste" aria-pressed="false">
+        <svg class="icone" aria-hidden="true" focusable="false"><use href="#i-contraste"/></svg>
+        Alto contraste
+      </button>
+    </div>
+    <nav id="navegacao" class="navegacao" aria-label="Seções do painel">
+      <ol class="navegacao-lista" id="navegacao-lista">
+        <li><a href="#visao-geral">Visão geral</a></li>
+      </ol>
+    </nav>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+    <section id="visao-geral" class="secao hero" aria-labelledby="titulo-visao">
+      <div class="largura">
+        <p class="kicker">Prova de conceito · DTPAR/SEGES/MGI</p>
+        <h1 id="titulo-visao">Acompanhamento e Validação da POC de Inteligência Artificial Aplicada aos Relatórios de Gestão das Transferências Especiais</h1>
+        <p class="lead">Este painel apoia os representantes do MGI que acompanham a POC. Reúne, em seis camadas, as regras da Administração Pública Federal, a governança de IA no MGI e na Secretaria de Governo Digital, os eixos e recursos do Plano Brasileiro de Inteligência Artificial (PBIA), as oportunidades disponíveis, o regramento das transferências especiais, o caminho das consultas públicas e o planejamento da POC. É a primeira iniciativa de IA do MGI voltada às transferências da União e ao TRANSFEREGOV.BR.</p>
+
+        <div class="br-message warning aviso-fixo" role="note" aria-label="Avisos de governança">
+          <div class="icon"><svg class="icone" aria-hidden="true" focusable="false"><use href="#i-alerta"/></svg></div>
+          <div class="content">
+            <p><strong>A IA é apoio, não decisão.</strong> Análise, parecer e decisão administrativa continuam com o agente público competente.</p>
+            <p><strong>Proteção de dados (LGPD).</strong> Amostras e testes da POC não podem conter dado pessoal sem tratamento, dado sensível ou informação sigilosa sem governança e autorização.</p>
+          </div>
+        </div>
+
+        <p class="baixar-apresentacao">
+          <a class="br-button primary" id="baixar-apresentacao" href="arquivos/apresentacao-painel-poc.pptx" download="apresentacao-painel-poc.pptx" data-base64="arquivos/apresentacao-painel-poc.pptx.b64.txt">
+            <svg class="icone" aria-hidden="true" focusable="false"><use href="#i-baixar"/></svg>
+            Baixar a apresentação
+          </a>
+          <span class="baixar-detalhe">PowerPoint, 6 slides, cerca de 2,6 MB. Versão 0.1 para validação.</span>
+        </p>
+
+        <ul class="numeros" id="numeros" aria-label="Números de referência"></ul>
+      </div>
+    </section>
+
+    <div id="secoes"></div>
+
+    <noscript>
+      <p class="largura aviso-sem-script">O conteúdo das camadas precisa de JavaScript ativado no navegador. O texto-fonte está em docs/guia-metodologico-poc.md.</p>
+    </noscript>
+  </main>
+
+  <footer id="rodape" class="rodape" tabindex="-1">
+    <div class="largura">
+      <p><strong>Aviso de governança.</strong> Painel de apoio ao planejamento, de uso interno. Não substitui norma, parecer nem decisão administrativa. Conteúdo elaborado com apoio de IA, com revisão humana pendente.</p>
+      <p>Os dados exibidos devem ser alimentados e validados com as fontes oficiais do caderno <cite id="nome-caderno"></cite>.</p>
+      <p class="versao" id="versao"></p>
+    </div>
+  </footer>
+
+  <div class="sr-only" id="anuncio" role="status" aria-live="polite"></div>
+
+  <script src="js/conteudo.js"></script>
+  <script src="js/regras.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

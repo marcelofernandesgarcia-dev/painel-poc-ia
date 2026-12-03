@@ -1,0 +1,87 @@
+/* tokens.css — única camada com valores literais do painel.
+ *
+ * Ordem de carregamento (index.html): vendor/govbr-ds/tokens-ds.min.css, componentes do DS, este arquivo, estilo.css.
+ * Regra: estilo.css só usa var(--…). O teste tests/painel/css.test.mjs recusa cor literal, degradê, vidro, brilho,
+ * sombra de texto e emoji em estilo.css.
+ * Tokens do DS conferidos no pacote @govbr-ds/core 3.7.0 (vendor/govbr-ds/VERSAO.md).
+ * Contraste calculado pela fórmula WCAG (scripts/contraste.py da skill entrega-profissional-dtpar).
+ */
+:root {
+  /* Identidade da DTPAR: template de apresentação Transferegov 2026, valores medidos no PDF. */
+  --cor-marca-titulo: #003366;      /* títulos, 12,61:1 sobre branco */
+  --cor-marca-amarelo: #ffc000;     /* traço sob títulos: decorativo (1,64:1), nunca em texto */
+  --cor-marca-linha: #dceaf7;       /* linhas finas */
+
+  /* Aptos só se instalada (licença Microsoft, não distribuída); Raleway hospedada em fonts/ (OFL 1.1). */
+  --font-family-base: Aptos, Raleway, sans-serif;
+
+  /* Cores: aliases dos tokens do DS, com o contraste sobre o fundo indicado. */
+  --cor-fundo: var(--pure-0);                         /* #fff */
+  --cor-fundo-suave: var(--gray-2);                   /* #f8f8f8, só em blocos sem elemento focável */
+  --cor-fundo-destaque: var(--blue-warm-vivid-5);     /* #edf5ff */
+  --cor-texto: var(--color);                          /* #333, 12,63:1 sobre branco */
+  --cor-texto-suave: var(--gray-60);                  /* #636363, 6,0:1 sobre branco */
+  --cor-titulo: var(--cor-marca-titulo);
+  --cor-interativo: var(--interactive);               /* #1351b4, 7,33:1 sobre branco */
+  --cor-interativo-hover: var(--blue-warm-vivid-80);  /* #0c326f */
+  --cor-sobre-interativo: var(--pure-0);
+  --cor-borda: var(--gray-20);                        /* #ccc, divisões decorativas */
+  --cor-borda-campo: var(--gray-40);                  /* #888, 3,54:1 sobre branco (controles) */
+  --cor-foco: var(--focus-color);                     /* #c2850c, 3,16:1 sobre branco */
+
+  /* Destaque da linha "Quem alimenta" e das metas dos indicadores. */
+  --cor-pendente-fundo: var(--yellow-vivid-5);        /* #fff5c2 */
+  --cor-pendente-texto: var(--blue-warm-vivid-90);    /* #071d41 sobre #fff5c2 */
+  --cor-alerta-fundo: var(--red-vivid-5);             /* #fff3f2 */
+  --cor-alerta-texto: var(--red-vivid-60);            /* #b50909 sobre #fff3f2 */
+
+  /* Alto contraste (modo do botão "Alto contraste"): preto e branco puros e amarelo do DS para links. */
+  --ac-fundo: var(--pure-100);
+  --ac-texto: var(--pure-0);
+  --ac-link: var(--yellow-vivid-5);
+
+  /* Tipografia: corpo em 16 px (o DS usa 14 px; decisão do projeto); nenhum texto abaixo de 14 px. */
+  --texto-piso: 0.875rem;
+  --texto-corpo: 1rem;
+  --texto-lead: 1.125rem;
+  --texto-up-1: 1.2rem;
+  --texto-up-2: 1.44rem;
+  --texto-up-3: 1.728rem;
+  --titulo-hero: clamp(1.6rem, 6vw, 2.6rem);
+  --numero-destaque: clamp(1.6rem, 5vw, 2.2rem);
+  --espacamento-kicker: 0.08em;
+
+  /* Medidas */
+  --largura-max: 75rem;
+  --largura-leitura: 46rem;
+  --largura-card: 18rem;
+  --largura-item: 30rem;            /* cartão de item: duas colunas na largura máxima */
+  --largura-prompt: 26rem;
+  --tamanho-logo: 2.5rem;
+  --tamanho-traco-acento: 3.5rem;
+  --espessura-traco-acento: 4px;
+  --espessura-progresso: 0.5rem;
+  --espessura-borda-destaque: 4px;
+  --espessura-foco: 3px;
+  --tamanho-alvo: 2.75rem;          /* 44 px: alvo de toque mínimo */
+  --tamanho-icone: 1.25rem;
+  --traco-icone: 2;
+  --altura-cabecalho: 4.5rem;
+  --transicao-curta: 0.15s ease-out;
+
+  --largura-nav: 8rem;              /* item da navegação: 7 itens em uma linha a partir de 1024 px */
+  --largura-titulo: 52rem;
+  --largura-titulo-item: 12rem;
+  --largura-elo: 11rem;             /* elo da cadeia PBIA → POC: 5 por linha a 1200 px */
+  --largura-tela: 15rem;            /* card de tela da camada 5: 4 por linha a 1200 px */
+  --proporcao-miniatura: 16 / 10;   /* miniatura das telas (capturas de 1280 × 800) */
+  --largura-tabela-min: 40rem;      /* abaixo disso a tabela rola dentro da própria região */
+  --recuo-ancora: 0;                /* cabeçalho só fica fixo a partir de 1024 px */
+
+  --camada-cabecalho: 900;
+  --camada-aviso: 1000;
+}
+
+@media (min-width: 1024px) {
+  :root { --recuo-ancora: 10rem; }  /* altura do cabeçalho fixo com a navegação */
+}
