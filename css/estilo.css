@@ -95,7 +95,6 @@ h1 { font-size: var(--titulo-hero); font-weight: var(--font-weight-extra-bold); 
 .aviso-fixo .content p { margin-bottom: var(--spacing-scale-half); }
 .baixar-apresentacao { display: flex; flex-wrap: wrap; align-items: center; gap: var(--spacing-scale-2x); margin: var(--spacing-scale-3x) 0 0; }
 .baixar-apresentacao .br-button { gap: var(--spacing-scale-base); text-decoration: none; }
-.baixar-detalhe { color: var(--cor-texto-suave); }
 .aviso-sem-script, .alerta {
   padding: var(--spacing-scale-2x); background: var(--cor-alerta-fundo); color: var(--cor-alerta-texto);
   border-left: var(--espessura-borda-destaque) solid var(--cor-alerta-texto);

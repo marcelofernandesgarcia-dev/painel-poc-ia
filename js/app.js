@@ -503,7 +503,7 @@
     }
 
     document.getElementById('nome-caderno').textContent = C.CADERNO;
-    document.getElementById('versao').textContent = C.VERSAO.rotulo + ' de ' + C.VERSAO.data + ' · uso interno.';
+    document.getElementById('versao').textContent = 'Atualizado em ' + C.VERSAO.data + ' · uso interno.';
     if (C.EXIBIR.prontidao) { atualizarProgressoProntidao(); }
   }
 
