@@ -35,11 +35,6 @@
   --cor-alerta-fundo: var(--red-vivid-5);             /* #fff3f2 */
   --cor-alerta-texto: var(--red-vivid-60);            /* #b50909 sobre #fff3f2 */
 
-  /* Alto contraste (modo do botão "Alto contraste"): preto e branco puros e amarelo do DS para links. */
-  --ac-fundo: var(--pure-100);
-  --ac-texto: var(--pure-0);
-  --ac-link: var(--yellow-vivid-5);
-
   /* Tipografia: corpo em 16 px (o DS usa 14 px; decisão do projeto); nenhum texto abaixo de 14 px. */
   --texto-piso: 0.875rem;
   --texto-corpo: 1rem;

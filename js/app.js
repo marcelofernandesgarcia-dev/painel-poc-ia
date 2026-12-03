@@ -1,7 +1,7 @@
 /* app.js — monta a página a partir de PainelConteudo e trata os controles.
  * Não guarda dado próprio: o conteúdo vem de conteudo.js e os cálculos de regras.js.
  * Texto sempre por textContent (nunca innerHTML com dado).
- * Armazenamento local: só a preferência de contraste e as marcações da lista de prontidão (nenhum dado pessoal).
+ * Armazenamento local: só as marcações da lista de prontidão (nenhum dado pessoal).
  */
 (function () {
   'use strict';
@@ -9,7 +9,6 @@
   var C = window.PainelConteudo;
   var R = window.PainelRegras;
   var CHAVE_PRONTIDAO = 'painel-poc-prontidao-v1';
-  var CHAVE_CONTRASTE = 'painel-poc-contraste';
   var anuncio = document.getElementById('anuncio');
 
   function avisar(texto) {
@@ -508,12 +507,6 @@
     if (C.EXIBIR.prontidao) { atualizarProgressoProntidao(); }
   }
 
-  /* ---------- alto contraste ---------- */
-  function aplicarContraste(ativo) {
-    document.documentElement.classList.toggle('alto-contraste', ativo);
-    document.getElementById('botao-contraste').setAttribute('aria-pressed', ativo ? 'true' : 'false');
-  }
-
   /* ---------- download da apresentação ----------
      Aberto do disco ou de servidor local, o link baixa o arquivo direto (atributo download).
      Publicado no claude.ai, a página roda isolada e só entrega arquivo pela capacidade "downloads",
@@ -554,11 +547,4 @@
   });
 
   montar();
-  aplicarContraste(ler(CHAVE_CONTRASTE) === 'sim');
-  document.getElementById('botao-contraste').addEventListener('click', function () {
-    var ativo = !document.documentElement.classList.contains('alto-contraste');
-    aplicarContraste(ativo);
-    gravar(CHAVE_CONTRASTE, ativo ? 'sim' : 'nao');
-    avisar(ativo ? 'Alto contraste ativado.' : 'Alto contraste desativado.');
-  });
 }());

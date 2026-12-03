@@ -58,8 +58,6 @@ main:focus, footer:focus { outline: none; }
   font-weight: var(--font-weight-extra-bold); font-size: var(--texto-up-1);
   border-left: var(--surface-width-sm) solid var(--cor-marca-linha); padding-left: var(--spacing-scale-2x);
 }
-.cabecalho-sub { display: block; font-size: var(--texto-piso); font-weight: var(--font-weight-medium); color: var(--cor-texto-suave); }
-.botao-contraste { display: inline-flex; gap: var(--spacing-scale-base); align-items: center; }
 
 .navegacao { max-width: var(--largura-max); margin: 0 auto; padding: 0 var(--spacing-scale-2x) var(--spacing-scale-base); }
 .navegacao-lista {
@@ -208,22 +206,3 @@ h1 { font-size: var(--titulo-hero); font-weight: var(--font-weight-extra-bold); 
 .rodape p { max-width: var(--largura-leitura); }
 .versao { color: var(--cor-texto-suave); font-size: var(--texto-piso); }
 
-/* ---------- alto contraste ---------- */
-html.alto-contraste body, html.alto-contraste .cabecalho, html.alto-contraste .rodape,
-html.alto-contraste .item, html.alto-contraste .prompt, html.alto-contraste .cadeia-elo, html.alto-contraste .tela,
-html.alto-contraste .prompt-texto, html.alto-contraste .linha-categoria th, html.alto-contraste .responsavel,
-html.alto-contraste .campo textarea, html.alto-contraste .br-message,
-html.alto-contraste .alerta, html.alto-contraste .br-skiplink a {
-  background: var(--ac-fundo); color: var(--ac-texto); border-color: var(--ac-texto);
-}
-html.alto-contraste h1, html.alto-contraste h2, html.alto-contraste h3, html.alto-contraste h4,
-html.alto-contraste .cabecalho-titulo, html.alto-contraste .kicker, html.alto-contraste .texto-suave,
-html.alto-contraste .fonte, html.alto-contraste .cenario, html.alto-contraste .numero-valor,
-html.alto-contraste .numero-fonte, html.alto-contraste .cabecalho-sub, html.alto-contraste .progresso-rotulo,
-html.alto-contraste .versao, html.alto-contraste .nav-numero,
-html.alto-contraste .cadeia-rotulo, html.alto-contraste .tabela caption,
-html.alto-contraste .tabela thead th, html.alto-contraste .grupo-prontidao legend, html.alto-contraste .fluxo li,
-html.alto-contraste .numero-camada, html.alto-contraste .tela-passo, html.alto-contraste .br-message .icon, html.alto-contraste .br-message .content { color: var(--ac-texto); }
-html.alto-contraste a, html.alto-contraste .preencher summary { color: var(--ac-link); }
-html.alto-contraste .br-button { background: var(--ac-fundo); color: var(--ac-link); border: var(--surface-width-md) solid var(--ac-link); }
-html.alto-contraste .logo { background: var(--ac-texto); padding: var(--spacing-scale-half); }
